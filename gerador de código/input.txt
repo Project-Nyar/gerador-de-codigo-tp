@@ -1,0 +1,26 @@
+int limite = 5;
+int resultado_if;
+int soma_while = 0;
+int soma_for = 0;
+
+// 1. TESTE DO IF / ELSE
+// Testa a condição estritamente booleana e os saltos (beq e jump)
+if (limite > 0) {
+    resultado_if = 100;
+} else {
+    resultado_if = 0;
+}
+
+// 2. TESTE DO WHILE
+// Testa o loop com condição reavaliada a cada ciclo
+int contador = 0;
+while (contador < limite) {
+    soma_while = soma_while + 10;
+    contador = contador + 1;
+}
+
+// 3. TESTE DO FOR
+// Testa a inicialização, condição, incremento e a coreografia dos 4 labels
+for (int i = 0; i < limite; i = i + 1) {
+    soma_for = soma_for + 20;
+}
